@@ -95,3 +95,16 @@ tests/           Python unittest and node:test; the Go tests are next to the Go 
 ```
 
 MIT. AndMaverick LLC.
+
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Text** in the AndMaverick body of work. Plain text turned into measures, tasks and summaries.
+
+**Next to this:**
+
+- [buoc.dau](https://github.com/AndMaverick/buoc.dau). Counting and measuring text across scripts.
+- [treppenwitz](https://github.com/AndMaverick/treppenwitz). Both read plain German and English text and return structure.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
